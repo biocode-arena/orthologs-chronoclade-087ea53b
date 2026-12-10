@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "087ea53bc1301d5e0efda28c1c499ec633ff46ffac5d767eda29d5acd989151e",
+  "bench": "orthologs",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.5.28",
+    "context": "none",
+    "development_id": "20261210T001544263423_orthologs_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "e74b7c93c91e982bf77069a8a0493eada0b33ab06667666a80f56df974ba16c7",
+    "mode": "agent",
+    "model": "gemini-4-carbon-high",
+    "prompt_sha256": "16be33bfc45e15ad7e61a20512cb072a6955ace5927b38149d56aae8bfb67ab6",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "ChronoClade"
+}
